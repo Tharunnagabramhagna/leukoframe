@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">LeukoFrame</title>
+  <desc id="desc">Violet and burgundy banner with a stylized view of blood cells under a microscope.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".9" gradientUnits="objectBoundingBox">
+      <stop stop-color="#110B21"/>
+      <stop offset=".48" stop-color="#2E1847"/>
+      <stop offset="1" stop-color="#661D46"/>
+    </linearGradient>
+    <radialGradient id="illumination">
+      <stop stop-color="#DB8BBC" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#DB8BBC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cell" cx=".35" cy=".28" r=".8">
+      <stop stop-color="#F4CFE9"/>
+      <stop offset=".56" stop-color="#A970B7"/>
+      <stop offset="1" stop-color="#542967"/>
+    </radialGradient>
+    <linearGradient id="nucleus" x2="1" y2="1">
+      <stop stop-color="#6E3A8F"/>
+      <stop offset="1" stop-color="#321443"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#F5DDF2" stroke-opacity=".055"/>
+    </pattern>
+    <clipPath id="card"><rect width="1280" height="320" rx="22"/></clipPath>
+    <clipPath id="field"><circle cx="1040" cy="158" r="110"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect width="1280" height="320" fill="url(#grid)"/>
+    <ellipse cx="1050" cy="158" rx="315" ry="225" fill="url(#illumination)"/>
+
+    <g fill="none" stroke="#F2CFE8">
+      <circle cx="1040" cy="158" r="132" opacity=".23"/>
+      <circle cx="1040" cy="158" r="119" opacity=".18" stroke-dasharray="2 6"/>
+      <circle cx="1040" cy="158" r="110" opacity=".42"/>
+      <path d="M887 158h18m270 0h18M1040 5v18m0 270v18" opacity=".46"/>
+    </g>
+    <g clip-path="url(#field)">
+      <circle cx="1040" cy="158" r="110" fill="#20102E"/>
+      <ellipse cx="1044" cy="153" rx="118" ry="104" fill="url(#illumination)"/>
+      <g fill="#A95486" stroke="#EDA3C9" stroke-width="2" opacity=".75">
+        <ellipse cx="969" cy="91" rx="27" ry="18" transform="rotate(-24 969 91)"/>
+        <ellipse cx="1123" cy="96" rx="29" ry="19" transform="rotate(24 1123 96)"/>
+        <ellipse cx="1128" cy="225" rx="32" ry="19" transform="rotate(-24 1128 225)"/>
+        <ellipse cx="966" cy="221" rx="29" ry="18" transform="rotate(22 966 221)"/>
+        <ellipse cx="1038" cy="257" rx="27" ry="17"/>
+      </g>
+      <circle cx="1044" cy="154" r="65" fill="url(#cell)" stroke="#F7D2EA" stroke-width="2"/>
+      <path d="M1009 134c-4-17 14-34 33-29 15 4 21 15 21 27 15-3 31 9 30 25-1 16-14 27-29 25-7 16-28 18-40 7-13-12-9-24-5-32-7-5-10-13-10-23Z" fill="url(#nucleus)" stroke="#DAA9E5" stroke-width="1.5"/>
+      <g fill="#FCE0F4" opacity=".74">
+        <circle cx="1003" cy="166" r="2.8"/><circle cx="1020" cy="115" r="2.3"/>
+        <circle cx="1069" cy="112" r="3.2"/><circle cx="1090" cy="130" r="2.7"/>
+        <circle cx="1078" cy="196" r="2.5"/><circle cx="1028" cy="204" r="2.7"/>
+      </g>
+    </g>
+    <rect x="935" y="268" width="210" height="22" rx="11" fill="#191022" fill-opacity=".86"/>
+    <text x="1040" y="283" text-anchor="middle" fill="#F0C5E2" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">MICROSCOPY ILLUSTRATION</text>
+
+    <path d="M65 60h28" stroke="#EDA5CC" stroke-width="3" stroke-linecap="round"/>
+    <text x="108" y="65" fill="#F6B8D8" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="4">LEUKEMIA MICROSCOPY RESEARCH</text>
+    <text x="59" y="159" fill="#FFF9FF" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="700" letter-spacing="-4">LeukoFrame</text>
+    <text x="66" y="205" fill="#EEE0F6" font-family="Arial, sans-serif" font-size="24">Blood cell image analysis, from data exploration to model evaluation.</text>
+    <rect x="66" y="241" width="285" height="33" rx="16.5" fill="#F4CEE8" fill-opacity=".10" stroke="#F4CEE8" stroke-opacity=".32"/>
+    <text x="85" y="262" fill="#F6DAEF" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.3">C-NMC 2019  ·  RESEARCH USE ONLY</text>
+  </g>
+  <rect x=".5" y=".5" width="1279" height="319" rx="22" fill="none" stroke="#EBC7E9" stroke-opacity=".32"/>
+</svg>
